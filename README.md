@@ -4,7 +4,7 @@
 
 ### 🚀 About Me
 
-**WordPress & Frontend Developer with 4+ years of commercial experience** (2 years in high-traffic iGaming + client & e-commerce projects).
+**Full-Stack WordPress Developer with 4+ years of commercial experience** (2 years in high-traffic iGaming + client & e-commerce projects).
 
 I build fast, responsive, and reliable web interfaces with **Vanilla JavaScript (ES6+)**, **HTML5**, and modern **CSS3**, backed by custom CMS architectures on **WordPress & PHP** and **WooCommerce** (without heavy page builders). I prioritize clean, lightweight native code for maximum performance and zero overhead, while utilizing **SCSS**, **Tailwind CSS**, and **BEM** when required by project guidelines. My workflows include robust asset bundling (**Vite**, **Webpack**), containerization with **Docker**, and continuous deployment via **GitLab CI** and **Git**.
 
