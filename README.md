@@ -30,6 +30,7 @@ I build custom **WordPress themes, plugins, and integrations in PHP 8.1+ (OOP, P
 * **Gutenberg (Block API v3) & Admin UX:** Native Gutenberg blocks (`block.json`, server-side `render.php`) and flexible ACF Pro patterns so content teams can build pages safely.
 * **Frontend, Performance & CWV:** Mobile-First (90%+ traffic), Vanilla JavaScript (ES6+), HTML5, CSS3, SCSS, Tailwind CSS, BEM, GSAP, HTML5 Canvas - optimizing LCP, INP, and CLS.
 * **Technical SEO & Deploy:** Schema.org (JSON-LD), `canonical` / `hreflang`, Docker, Linux/SSH (VPS), GitLab CI, GitHub Actions, Cloudflare, Transients / Object Cache.
+* **AI-Driven Development:** Using Claude Code and AI agents to accelerate prototyping, boilerplate, and test scaffolding under strict manual architecture and security review.
 
 ---
 
