@@ -4,7 +4,7 @@
 
 ### 🚀 About Me
 
-**Full-Stack WordPress Developer with 4+ years of commercial experience** (product team in iGaming & end-to-end client projects since 2022).
+**Full-Stack WordPress Developer with 4 years of commercial experience** (product engineering & client projects under NDA since 2022).
 
 I build custom **WordPress themes, plugins, and integrations in PHP 8.1+ (OOP, PSR-4, REST API)** without heavy page builders, **WooCommerce (HPOS)** stores, and native **Gutenberg (Block API v3, ACF Pro)** blocks — with a strong focus on security (`nonce`, `$wpdb->prepare`), **Technical SEO**, and **Core Web Vitals**.
 
