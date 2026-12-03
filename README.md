@@ -4,40 +4,48 @@
 
 ### 🚀 About Me
 
-**Full-Stack WordPress Developer with 4+ years of commercial experience** (2 years in high-traffic iGaming + client & e-commerce projects).
+**Full-Stack WordPress Developer with 4+ years of commercial experience** (product team in iGaming & end-to-end client projects since 2022).
 
-I build fast, responsive, and reliable web interfaces with **Vanilla JavaScript (ES6+)**, **HTML5**, and modern **CSS3**, backed by custom CMS architectures on **WordPress & PHP** and **WooCommerce** (without heavy page builders). I prioritize clean, lightweight native code for maximum performance and zero overhead, while utilizing **SCSS**, **Tailwind CSS**, and **BEM** when required by project guidelines. My workflows include robust asset bundling (**Vite**, **Webpack**), containerization with **Docker**, and continuous deployment via **GitLab CI** and **Git**.
+I build custom **WordPress themes, plugins, and integrations in PHP 8.1+ (OOP, PSR-4, REST API)** without heavy page builders, **WooCommerce (HPOS)** stores, and native **Gutenberg (Block API v3, ACF Pro)** blocks — with a strong focus on security (`nonce`, `$wpdb->prepare`), **Technical SEO**, and **Core Web Vitals**.
 
-🌐 **Portfolio:** [lelyaler.github.io/Portfolio](https://lelyaler.github.io/Portfolio/?lang=en)  
-📄 **CV:** [lelyaler.github.io/cv](https://lelyaler.github.io/cv/)  
+🌐 **Portfolio:** [lelyaler.github.io/Portfolio](https://lelyaler.github.io/Portfolio/)  
+📄 **CV / Resume:** [lelyaler.github.io/anketa](https://lelyaler.github.io/anketa/)  
 💼 **LinkedIn:** [linkedin.com/in/lelyaler](https://linkedin.com/in/lelyaler)
+
+---
+
+### ⭐ Featured Open-Source Projects
+
+* **[SEO Sentinel](https://github.com/Lelyaler/seo-sentinel)** — Technical SEO & GEO audit toolkit (PHP 8.2, PSR-4, Schema.org JSON-LD, PHPUnit, PHPCS, CI).
+* **[WP MultiGEO Engine](https://github.com/Lelyaler/wp-multigeo-engine)** — Multi-regional localization & differentiated `canonical` / `hreflang` engine with REST API (`X-API-Key`), PHPUnit & CI.
+* **[Techwear Store WP](https://github.com/Lelyaler/techwear-wp-theme)** — Custom WordPress e-commerce theme (PHP 8.1+, PSR-4, CPT + Transients API, REST API checkout, Gutenberg Block API v3, PHPUnit).
+* **[Sneakmax WooCommerce](https://github.com/Lelyaler/sneakmax-woocommerce)** — Custom WooCommerce theme (HPOS Ready, AJAX catalog, Quick View).
+* **[Legal Corporate Theme](https://github.com/Lelyaler/legal-wordpress)** — Custom WordPress theme built on 6 native Gutenberg blocks (Block API) + automatic JSON-LD.
 
 ---
 
 #### 🛠 Core Expertise:
 
-* **Vanilla JavaScript & Modern DOM:** Deep understanding of pure JavaScript (ES6+), asynchronous programming (Promises, Async/Await), Web APIs (Canvas, Audio, Intersection Observer), and smooth animations with **GSAP**.
-* **Responsive HTML5 & Modern CSS:** Semantic markup, Mobile-First approach (90%+ traffic), high fidelity to Figma design mockups, CSS Grid & Flexbox, **SCSS / Sass**, **Tailwind CSS**, and BEM methodology.
-* **WordPress Architecture & PHP:** Custom theme and plugin engineering from scratch, clean template hierarchy, custom Gutenberg blocks with ACF Pro, WP_Query, `$wpdb`, REST API endpoints, and WooCommerce setup without heavy builders.
-* **Web Performance & Optimization:** Core Web Vitals optimization (reducing LCP, eliminating CLS, accelerating load times by 30-40%), modern asset compression (WebP/AVIF), critical rendering path tuning, and clean caching policies (WP Rocket, Cloudflare CDN).
-* **Technical SEO & Microdata:** Schema.org (JSON-LD) structured data for rich snippets, OpenGraph, multilingual architectures (WPML / Polylang), canonical/hreflang tags, and indexing control via Google Search Console.
-* **Build Tools, Docker & DevOps:** Automated build pipelines with **Vite** and **Webpack**; containerization with **Docker**; version control and deployment with **Git**, **GitLab CI**, and **Linux/VPS** administration.
+* **Custom WordPress & PHP:** Themes and plugins from scratch (OOP, PSR-4, Composer, PHPUnit, hooks/filters), custom REST API endpoints, WooCommerce (HPOS), security (`nonce`, `$wpdb->prepare`, sanitization).
+* **Gutenberg (Block API v3) & Admin UX:** Native Gutenberg blocks (`block.json`, server-side `render.php`) and flexible ACF Pro patterns so content teams can build pages safely.
+* **Frontend, Performance & CWV:** Mobile-First (90%+ traffic), Vanilla JavaScript (ES6+), HTML5, CSS3, SCSS, Tailwind CSS, BEM, GSAP, HTML5 Canvas — optimizing LCP, INP, and CLS.
+* **Technical SEO & Deploy:** Schema.org (JSON-LD), `canonical` / `hreflang`, Docker, Linux/SSH (VPS), GitLab CI, GitHub Actions, Cloudflare, Transients / Object Cache.
 
 ---
 
 ### 💻 Technologies & Stack:
 
 <div>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP 8.2+" width="40" height="40"/>&nbsp;
+  <img src="icons/wordpress.svg" alt="WordPress" title="WordPress" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" title="WooCommerce (HPOS)" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" alt="Composer" title="Composer / PSR-4" width="40" height="40"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40"/>&nbsp;
   <img src="icons/JavaScript.svg" alt="JavaScript" title="JavaScript (ES6+)" width="40" height="40"/>&nbsp;
   <img src="icons/HTML.svg" alt="HTML5" title="HTML5" width="40" height="40"/>&nbsp;
   <img src="icons/CSS.svg" alt="CSS3" title="CSS3" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP" width="40" height="40"/>&nbsp;
-  <img src="icons/wordpress.svg" alt="WordPress" title="WordPress" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/woocommerce/woocommerce-original.svg" alt="WooCommerce" title="WooCommerce" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"/>&nbsp;
   <img src="icons/Sass.svg" alt="Sass / SCSS" title="Sass / SCSS" width="40" height="40"/>&nbsp;
-  <img src="icons/typescript.svg" alt="TypeScript" title="TypeScript" width="40" height="40"/>&nbsp;
-  <img src="icons/React-Dark.svg" alt="React" title="React" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="40" height="40"/>&nbsp;
   <img src="icons/webpack-original.svg" alt="Webpack" title="Webpack" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/>&nbsp;
