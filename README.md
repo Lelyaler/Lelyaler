@@ -17,14 +17,14 @@ I build custom **WordPress themes, plugins, and integrations in PHP 8.1+ (OOP, P
 ### ⭐ Featured Open-Source Projects
 
 * **[SEO Sentinel](https://github.com/Lelyaler/seo-sentinel)** — Technical SEO & GEO audit toolkit (PHP 8.2, PSR-4, Schema.org JSON-LD, PHPUnit, PHPCS, CI).
-* **[WP MultiGEO Engine](https://github.com/Lelyaler/wp-multigeo-engine)** — Multi-regional localization & differentiated `canonical` / `hreflang` engine with REST API (`X-API-Key`), PHPUnit & CI.
-* **[Techwear Store WP](https://github.com/Lelyaler/techwear-wp-theme)** — Custom WordPress e-commerce theme (PHP 8.1+, PSR-4, CPT + Transients API, REST API checkout, Gutenberg Block API v3, PHPUnit).
-* **[Sneakmax WooCommerce](https://github.com/Lelyaler/sneakmax-woocommerce)** — Custom WooCommerce theme (HPOS Ready, AJAX catalog, Quick View).
-* **[Legal Corporate Theme](https://github.com/Lelyaler/legal-wordpress)** — Custom WordPress theme built on 6 native Gutenberg blocks (Block API) + automatic JSON-LD.
+* **[WP MultiGEO Engine](https://github.com/Lelyaler/wp-multigeo-engine)** ([Live Demo](https://playground.wordpress.net/?blueprint-url=https://lelyaler.github.io/Portfolio/blueprints/wp-multigeo-engine.json)) — Multi-regional localization & differentiated `canonical` / `hreflang` engine with REST API (`X-API-Key`), PHPUnit & CI.
+* **[Techwear Store WP](https://github.com/Lelyaler/techwear-wp-theme)** ([Live Demo](https://playground.wordpress.net/#eyIkc2NoZW1hIjoiaHR0cHM6Ly9wbGF5Z3JvdW5kLndvcmRwcmVzcy5uZXQvYmx1ZXByaW50LXNjaGVtYS5qc29uIiwicHJlZmVycmVkVmVyc2lvbnMiOnsicGhwIjoiOC4zIiwid3AiOiJsYXRlc3QifSwibG9naW4iOnRydWUsImxhbmRpbmdQYWdlIjoiLyIsInN0ZXBzIjpbeyJzdGVwIjoiaW5zdGFsbFRoZW1lIiwidGhlbWVEYXRhIjp7InJlc291cmNlIjoidXJsIiwidXJsIjoiaHR0cHM6Ly9sZWx5YWxlci5naXRodWIuaW8vUG9ydGZvbGlvL2JsdWVwcmludHMvdGVjaHdlYXItd3AtdGhlbWUuemlwIn0sIm9wdGlvbnMiOnsiYWN0aXZhdGUiOnRydWV9fV19)) — Custom WordPress e-commerce theme (PHP 8.1+, PSR-4, CPT + Transients API, REST API checkout, Gutenberg Block API v3, PHPUnit).
+* **[Sneakmax WooCommerce](https://github.com/Lelyaler/sneakmax-woocommerce)** ([Live Demo](https://playground.wordpress.net/?blueprint-url=https://lelyaler.github.io/Portfolio/blueprints/sneakmax-woocommerce.json)) — Custom WooCommerce theme (HPOS Ready, AJAX catalog, Quick View).
+* **[Legal Corporate Theme](https://github.com/Lelyaler/legal-wordpress)** ([Live Demo](https://playground.wordpress.net/?blueprint-url=https://lelyaler.github.io/Portfolio/blueprints/legal-wordpress.json)) — Custom WordPress theme built on 6 native Gutenberg blocks (Block API) + automatic JSON-LD.
 
 ---
 
-#### 🛠 Core Expertise:
+### 🛠 Core Expertise
 
 * **Custom WordPress & PHP:** Themes and plugins from scratch (OOP, PSR-4, Composer, PHPUnit, hooks/filters), custom REST API endpoints, WooCommerce (HPOS), security (`nonce`, `$wpdb->prepare`, sanitization).
 * **Gutenberg (Block API v3) & Admin UX:** Native Gutenberg blocks (`block.json`, server-side `render.php`) and flexible ACF Pro patterns so content teams can build pages safely.
@@ -33,7 +33,7 @@ I build custom **WordPress themes, plugins, and integrations in PHP 8.1+ (OOP, P
 
 ---
 
-### 💻 Technologies & Stack:
+### 💻 Technologies & Stack
 
 <div>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP 8.2+" width="40" height="40"/>&nbsp;
@@ -47,14 +47,12 @@ I build custom **WordPress themes, plugins, and integrations in PHP 8.1+ (OOP, P
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="40" height="40"/>&nbsp;
   <img src="icons/Sass.svg" alt="Sass / SCSS" title="Sass / SCSS" width="40" height="40"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" alt="Vite" title="Vite" width="40" height="40"/>&nbsp;
-  <img src="icons/webpack-original.svg" alt="Webpack" title="Webpack" width="40" height="40"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40"/>&nbsp;
-  <img src="icons/Git.svg" alt="Git" title="Git" width="40" height="40"/>&nbsp;
+  <img src="icons/webpack-original.svg" alt="Webpack" title="Webpack" width="40" height="40"/>
 </div>
 
 ---
 
-### 🛠 Tools & Workflow:
+### 🧰 Tools & Workflow
 
 <div>
   <img src="icons/Git.svg" alt="Git" title="Git" width="40" height="40"/>&nbsp;
@@ -64,7 +62,7 @@ I build custom **WordPress themes, plugins, and integrations in PHP 8.1+ (OOP, P
   <img src="icons/VSCode-Dark.svg" alt="VS Code" title="VS Code" width="40" height="40"/>&nbsp;
   <img src="icons/chrome-devtools-svgrepo-com.svg" alt="Chrome DevTools" title="Chrome DevTools" width="40" height="40"/>&nbsp;
   <img src="icons/Figma-Light.svg" alt="Figma" title="Figma" width="40" height="40"/>&nbsp;
-  <img src="icons/photoshop.svg" alt="Photoshop" title="Photoshop" width="40" height="40"/>&nbsp;
+  <img src="icons/photoshop.svg" alt="Photoshop" title="Photoshop" width="40" height="40"/>
 </div>
 
 ---
